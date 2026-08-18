@@ -19,8 +19,20 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "OdontoPRO",
-  description: "Serviço para clínicas odontológicas.",
+  title: "OdontoPRO - Encontre os melhores profissionais em um único local!",
+  description:
+    "Nós somos uma plataforma para profissionais da saúde com foco em agilizar seu atendimento de forma simplificada e organizada.",
+  robots: {
+    index: true,
+    follow: true,
+    nocache: true,
+  },
+  openGraph: {
+    title: "OdontoPRO - Encontre os melhores profissionais em um único local!",
+    description:
+      "Nós somos uma plataforma para profissionais da saúde com foco em agilizar seu atendimento de forma simplificada e organizada.",
+    images: [`${process.env.NEXT_PUBLIC_URL}/doctor-hero.png`],
+  },
   other: {
     google: "notranslate",
   },
