@@ -14,7 +14,7 @@ export async function canCreateService(
 ): Promise<ResulPermissionProp> {
   try {
     const serviceCount = await prisma.service.count({
-      where: { userId: session?.user?.id },
+      where: { userId: session?.user?.id, status: true },
     });
 
     if (subscription && subscription.status === "active") {
