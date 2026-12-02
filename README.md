@@ -1,36 +1,131 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# OdontoPro
 
-## Getting Started
+Plataforma SaaS para gerenciamento de clínicas odontológicas, com recursos de agendamento online, gestão de serviços, autenticação de usuários e administração de assinaturas.
 
-First, run the development server:
+## 🦷 Sobre o projeto
+
+O **OdontoPro** é uma aplicação web desenvolvida para facilitar a gestão de consultórios e clínicas odontológicas.
+
+A plataforma permite que clínicas organizem seus serviços, disponibilizem horários para agendamento e gerenciem seus atendimentos por meio de um painel administrativo.
+
+O sistema também conta com uma estrutura de assinaturas, permitindo a disponibilização de diferentes planos de utilização.
+
+## ✨ Funcionalidades
+
+- Cadastro e autenticação de usuários.
+- Gerenciamento de clínicas.
+- Perfis para clínicas e pacientes.
+- Agendamento online de consultas.
+- Calendário para visualização de agendamentos.
+- Gerenciamento de serviços odontológicos.
+- Controle de horários disponíveis.
+- Painel administrativo.
+- Integração com Google OAuth.
+- Gerenciamento de assinaturas.
+- Pagamentos recorrentes com Stripe.
+- Integração com webhooks para atualização de pagamentos.
+- Upload e gerenciamento de imagens.
+
+## 🛠️ Tecnologias utilizadas
+
+| Tecnologia | Aplicação |
+|---|---|
+| Next.js | Framework para desenvolvimento web |
+| React | Construção da interface |
+| TypeScript | Tipagem estática |
+| Tailwind CSS | Estilização |
+| shadcn/ui | Componentes de interface |
+| Prisma ORM | Gerenciamento e comunicação com o banco de dados |
+| PostgreSQL | Banco de dados relacional |
+| NeonDB | Banco de dados PostgreSQL na nuvem |
+| NextAuth.js | Autenticação de usuários |
+| Google OAuth | Autenticação com conta Google |
+| Stripe | Gerenciamento de pagamentos e assinaturas |
+| Cloudinary | Armazenamento e gerenciamento de imagens |
+| Vercel | Hospedagem e deploy |
+
+## 📂 Estrutura do projeto
+
+```text
+odontopro/
+├── prisma/
+├── public/
+├── src/
+│   ├── app/
+│   ├── components/
+│   ├── lib/
+│   └── ...
+├── package.json
+├── prisma/
+└── tsconfig.json
+```
+
+## ⚙️ Instalação e execução
+
+### Pré-requisitos
+
+- Node.js
+- npm
+- PostgreSQL ou conta no NeonDB
+- Conta no Stripe
+- Conta no Cloudinary
+
+### 1. Clone o repositório
+
+```bash
+git clone https://github.com/cleanthob/odontopro.git
+```
+
+### 2. Entre na pasta do projeto
+
+```bash
+cd odontopro
+```
+
+### 3. Instale as dependências
+
+```bash
+npm install
+```
+
+### 4. Configure as variáveis de ambiente
+
+Crie um arquivo `.env` na raiz do projeto e configure as credenciais necessárias para o banco de dados, autenticação, pagamentos e armazenamento de imagens.
+
+### 5. Configure o banco de dados
+
+Execute as migrações do Prisma:
+
+```bash
+npx prisma migrate dev
+```
+
+Gere o Prisma Client:
+
+```bash
+npx prisma generate
+```
+
+### 6. Execute a aplicação
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+A aplicação estará disponível em:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```text
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🎯 Objetivo
 
-## Learn More
+O projeto foi desenvolvido para aplicar conhecimentos de desenvolvimento Full Stack, arquitetura de aplicações web, integração com serviços externos, autenticação, gerenciamento de banco de dados e implementação de soluções SaaS.
 
-To learn more about Next.js, take a look at the following resources:
+Também demonstra a integração entre diferentes tecnologias para desenvolver uma plataforma voltada à digitalização e otimização de processos administrativos.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+**Desenvolvido por Cleantho Beltrão**
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+[GitHub](https://github.com/cleanthob) · [LinkedIn](https://www.linkedin.com/in/cleantho-beltrao/)
